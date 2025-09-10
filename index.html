@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Portfolio</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="navbar">
+      <h2>MyPortfolio</h2>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div id="home" class="section">
+      <h1>Hello, I am <span>Anish Saini</span></h1>
+      <p>I make websites and edit videos</p>
+      <a href="#projects">See My Work</a>
+    </div>
+
+    <div id="about" class="section">
+      <h2>About Me</h2>
+      <p>
+        I am learning web development. I want to make websites that look nice
+        and also work well.
+      </p>
+    </div>
+
+    <div id="projects" class="section">
+  <h2>Projects</h2>
+  <div class="projects-grid">
+    <div class="project">
+      <a href="https://github.com/anishsaini/music-player?tab=readme-ov-file" target="_blank">
+        <img src="./public/main-player.png" alt="Music Player">
+        <p>Music Player Project</p>
+      </a>
+    </div>
+    <div class="project">
+      <a href="https://github.com/anishsaini/music-player?tab=readme-ov-file" target="_blank">
+        <img src="./public/Screenshot 2025-09-10 at 11.52.02 AM.png" alt="Music Player">
+        <p>Admin Dashboard Project</p>
+      </a>
+    </div>
+    <div class="project">
+      <a href="https://github.com/anishsaini/music-player?tab=readme-ov-file" target="_blank">
+        <img src="./public/Screenshot 2025-09-10 at 11.56.20 AM.png" alt="Music Player">
+        <p>Crypto Tracker Project</p>
+      </a>
+    </div>
+  </div>
+</div>
+
+
+    <div id="services" class="section">
+  <h2>Services</h2>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="icon">💻</div>
+      <h3>Frontend Development</h3>
+      <p>Building responsive, modern UIs with HTML, CSS, JavaScript & React.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="icon"></div>
+      <h3>Backend Development</h3>
+      <p>Creating secure, scalable server-side apps with Node.js & databases.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="icon">🎬</div>
+      <h3>Video Editing</h3>
+      <p>Professional edits, effects & storytelling using industry tools.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="icon">🎮</div>
+      <h3>Unreal Engine</h3>
+      <p>Designing immersive 3D experiences & real-time environments.</p>
+    </div>
+  </div>
+</div>
+
+
+    <div id="contact" class="section">
+      <h2>Contact Me</h2>
+      <form action="https://formspree.io/f/xrbajlrq" method="POST">
+        <input type="text" name="name" placeholder="Your Name" /><br />
+        <input type="email" name="email" placeholder="Your Email" /><br />
+        <textarea name="message" placeholder="Message"></textarea><br />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+
+    <div class="footer">
+      <p>© 2025 Anish Saini</p>
+    </div>
+  </body>
+</html>
