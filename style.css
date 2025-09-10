@@ -12,8 +12,9 @@ body {
   line-height: 1.6;
 }
 
-
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   color: #00ff88;
   font-weight: 600;
   margin-bottom: 15px;
@@ -27,10 +28,6 @@ p {
   text-align: center;
   color: #aaa;
 }
-
-
-
-
 
 .navbar {
   display: flex;
@@ -69,21 +66,10 @@ p {
   text-shadow: 0 0 8px #00ff88;
 }
 
-
 .section {
   padding: 100px 40px;
   min-height: 100vh;
 }
-
-
-
-
-
-
-
-
-
-
 
 #home {
   display: flex;
@@ -115,7 +101,6 @@ p {
   text-decoration: none;
   transition: 0.3s;
   box-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
-  
 }
 
 #home a:hover {
@@ -125,26 +110,45 @@ p {
   box-shadow: 0 0 15px #00ff88;
 }
 
-
-
-
-
-
-
-
 #about {
-  background: #111;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px;
+  background: radial-gradient(circle at top left, #003322, #0a0a0a);
   border-top: 1px solid rgba(0, 255, 136, 0.1);
   border-bottom: 1px solid rgba(0, 255, 136, 0.1);
 }
 
+#about h2 {
+  width: 100%;
+  margin-bottom: 20px;
+  color: #00ff88;
+  font-size: 2rem;
+}
 
+#about p {
+  flex: 1;
+  min-width: 280px;
+  height: 500px;
+  margin-bottom: 30px;
+  border: 1px solid rgba(0, 255, 136, 0.2);
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(20, 20, 20, 0.9);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  line-height: 1.8;
+  font-size: 1.2rem;
+  color: #eee;
+}
 
-
-
-
-
-
+#about p:hover {
+  box-shadow: 0 8px 20px rgba(0, 255, 136, 0.3);
+  border-color: #00ff88;
+  transform: translateY(-5px) scale(1.02);
+  transition: 0.3s;
+}
 
 #projects {
   background: #0f0f0f;
@@ -164,7 +168,7 @@ p {
 
 .project {
   position: relative;
-  aspect-ratio: 1 / 1; /* perfect square */
+  aspect-ratio: 1 / 1; 
   border-radius: 12px;
   overflow: hidden;
   background: #1a1a1a;
@@ -178,7 +182,7 @@ p {
 }
 
 .project:hover {
-  transform: translateY(-8px) scale(1.03); /* popup effect */
+  transform: translateY(-8px) scale(1.03); 
   border-color: #00ff88;
   box-shadow: 0 8px 20px rgba(0, 255, 136, 0.35);
 }
@@ -196,19 +200,10 @@ p {
 .project p {
   position: relative;
   z-index: 3;
-  
 
   color: #ccc;
   font-size: 0.95rem;
-  
 }
-
-
-
-
-
-
-
 
 #services {
   background: #111;
@@ -263,13 +258,6 @@ p {
   line-height: 1.5;
 }
 
-
-
-
-
-
-
-
 #contact {
   background: #0f0f0f;
 }
@@ -295,7 +283,6 @@ p {
 
 #contact input:focus,
 #contact textarea:focus {
-
   outline: none;
   border-color: #00ff88;
 
@@ -319,10 +306,6 @@ p {
   border: 2px solid #00ff88;
   box-shadow: 0 0 12px #00ff88;
 }
-
-
-
-
 
 .footer {
   background: rgba(13, 13, 13, 0.8);
